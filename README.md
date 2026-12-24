@@ -1,142 +1,101 @@
-# Hey, I'm Pratik Bhattacharya 👋
+# Pratik Bhattacharya
 
-### Turning data into insights. Building towards intelligent systems.
+### Aspiring Data Engineer | Data Analyst
 
-<p align="left">
-  <a href="https://github.com/Pratik-Engn">
-    <img src="https://img.shields.io/badge/GitHub-Pratik--Engn-181717?style=for-the-badge&logo=github" />
-  </a>
-  <a href="https://www.linkedin.com/in/pratik-bhattacharya-de/">
-    <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin" />
-  </a>
-</p>
+**Building with data. Thinking in systems. Solving practical problems.**
+
+[![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/Pratik-Engn)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](YOUR_LINKEDIN_URL)
+![Location](https://img.shields.io/badge/Location-Kolkata%2C%20India-64748B?style=flat-square)
 
 ---
 
-## About Me
+## `01` — Introduction
 
-I'm a Physics graduate, educator turned technology enthusiast, and currently pursuing a **Diploma in Data Science from IIT Madras**.
+I'm a Physics graduate and former educator, currently pursuing a **Diploma in Data Science from IIT Madras**.
 
-My journey into technology comes from curiosity about how data, systems and intelligent applications work together.
+My focus is on understanding data beyond spreadsheets and queries — how it is collected, stored, transformed, processed and delivered to support meaningful decisions.
 
-I enjoy working with data, solving problems, exploring patterns and building practical applications. My current focus is strengthening my foundations in Data Analytics and moving towards Data Engineering, while exploring the possibilities of Artificial Intelligence.
+I'm developing my skills across Data Analytics and Data Engineering, with a particular interest in databases, data processing, pipeline development and scalable data systems.
 
-I believe that good technology should do more than work — it should solve meaningful problems.
-
-- 🎓 Diploma in Data Science — IIT Madras
-- 📍 Kolkata, India
-- 📊 Interested in Data Analytics & Data Engineering
-- 🐍 Working with Python and SQL
-- 🤖 Exploring AI, automation and intelligent applications
-- 🚀 Learning by building, experimenting and documenting
+I enjoy breaking down problems, experimenting with solutions and documenting what I learn through practical projects.
 
 ---
 
-## Tech Stack & Tools
+## `02` — Technical Stack
 
-### Languages & Databases
+**Languages & Querying**
 
-<p>
-  <img src="https://skillicons.dev/icons?i=python,mysql,postgres,git,github" />
-</p>
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
+![SQL](https://img.shields.io/badge/SQL-4479A1?style=flat-square&logo=mysql&logoColor=white)
 
-### Data Analytics
+**Data Analysis & Processing**
 
-<p>
-  <img src="https://img.shields.io/badge/Pandas-150458?style=flat-square&logo=pandas&logoColor=white" />
-  <img src="https://img.shields.io/badge/NumPy-013243?style=flat-square&logo=numpy&logoColor=white" />
-  <img src="https://img.shields.io/badge/Power%20BI-F2C811?style=flat-square&logo=powerbi&logoColor=black" />
-  <img src="https://img.shields.io/badge/Excel-217346?style=flat-square&logo=microsoftexcel&logoColor=white" />
-</p>
+![Pandas](https://img.shields.io/badge/Pandas-150458?style=flat-square&logo=pandas&logoColor=white)
+![NumPy](https://img.shields.io/badge/NumPy-013243?style=flat-square&logo=numpy&logoColor=white)
+![Excel](https://img.shields.io/badge/Excel-217346?style=flat-square&logo=microsoftexcel&logoColor=white)
+![Power BI](https://img.shields.io/badge/Power_BI-F2C811?style=flat-square&logo=powerbi&logoColor=black)
 
-### Development & Engineering
+**Databases & Development**
 
-<p>
-  <img src="https://skillicons.dev/icons?i=flask,django,docker,aws,vscode" />
-</p>
+![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white)
+![Flask](https://img.shields.io/badge/Flask-000000?style=flat-square&logo=flask&logoColor=white)
+![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
+![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white)
 
-*Continuously expanding my knowledge across data processing, visualization, databases, cloud technologies and engineering tools.*
+**Currently Exploring**
+
+![AWS](https://img.shields.io/badge/AWS-232F3E?style=flat-square&logo=amazonaws&logoColor=white)
+![dbt](https://img.shields.io/badge/dbt-FF694B?style=flat-square&logo=dbt&logoColor=white)
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
+![Apache Airflow](https://img.shields.io/badge/Airflow-017CEE?style=flat-square&logo=apacheairflow&logoColor=white)
 
 ---
 
-## What I'm Working Towards
+## `03` — Areas of Interest
 
-My interests lie at the intersection of data, engineering and intelligent technology.
+- **Data Analytics:** Exploring datasets, identifying patterns and extracting actionable insights.
+- **Data Engineering:** Understanding ETL/ELT workflows, data pipelines and data transformation.
+- **Database Systems:** Query optimization, relational database design and efficient data retrieval.
+- **Cloud Infrastructure:** Learning how modern data systems are deployed and maintained.
+- **Data Quality:** Building reliable workflows through validation, consistency and structured processing.
 
-| Area | Direction |
+---
+
+## `04` — Selected Work
+
+| Project | Description |
 |---|---|
-| Data Analytics | Extracting insights and supporting decisions |
-| Data Engineering | Building reliable data pipelines and systems |
-| Cloud Computing | Understanding scalable infrastructure |
-| Artificial Intelligence | Exploring intelligent applications and automation |
-| Machine Learning | Understanding data-driven predictive systems |
+| [SQL Journey](https://github.com/Pratik-Engn/Sql-Journey) | A documented journey of SQL practice, database querying and problem-solving. |
+| [Python Projects](https://github.com/Pratik-Engn/Short-Python-Projects) | Practical Python applications and programming exercises. |
+| [SQL Short Projects](https://github.com/Pratik-Engn/Sql-Short-Projects) | Hands-on SQL exercises and analytical queries. |
+| [Python Assignments](https://github.com/Pratik-Engn/python-assignments) | Programming fundamentals, logic and implementation practice. |
 
-I'm particularly interested in understanding how raw data moves through systems, becomes meaningful information, and eventually powers intelligent applications.
-
----
-
-## Featured Projects
-
-### 📊 Data Analytics
-Exploring datasets, discovering patterns, answering business questions and communicating insights through data.
-
-### 🗃️ SQL Journey
-A continuous collection of SQL exercises, queries and practical database problem-solving.
-
-[Explore SQL Journey →](https://github.com/Pratik-Engn/Sql-Journey)
-
-### 🐍 Python Assignments
-Building programming fundamentals through Python exercises, problem-solving and practical implementations.
-
-[Explore Python Assignments →](https://github.com/Pratik-Engn/python-assignments)
-
-### ⚙️ Python Projects
-A collection of small applications built to improve programming logic and practical development skills.
-
-[Explore Projects →](https://github.com/Pratik-Engn/Short-Python-Projects)
-
-### 🔎 SQL Short Projects
-Hands-on SQL practice using datasets and real-world analytical questions.
-
-[Explore SQL Projects →](https://github.com/Pratik-Engn/Sql-Short-Projects)
+More projects and technical explorations will be added as I build and learn.
 
 ---
 
-## Beyond Writing Code
+## `05` — Beyond Technology
 
-My earlier experience as a Physics and Mathematics educator shaped how I approach problem-solving.
+My background in Physics and teaching has shaped my approach to analytical thinking, problem-solving and communication.
 
-Teaching helped me develop an appreciation for breaking complex concepts into understandable pieces, asking better questions and communicating ideas clearly.
+I believe understanding a problem is just as important as knowing how to solve it.
 
-I bring that same curiosity into technology.
-
-I'm also interested in understanding how businesses operate, how products create value, and how technology can contribute to sustainable growth.
+I'm interested in building systems that are not only technically sound but also useful, efficient and meaningful in real-world applications.
 
 ---
 
-## A Little More About My Philosophy
+## `06` — Connect
 
-> Learn continuously. Build thoughtfully. Understand the problem before solving it.
+I'm always open to connecting with people in Data Analytics, Data Engineering and the wider technology community.
 
-I don't believe learning ends with knowing a programming language or mastering a framework.
-
-There is always another system to understand, another problem to solve and another idea worth exploring.
+- **GitHub:** [@Pratik-Engn](https://github.com/Pratik-Engn)
+- **LinkedIn:** [Connect with me](YOUR_LINKEDIN_URL)
+- **Location:** Kolkata, India
 
 ---
-
-## Let's Connect
-
-I'm always interested in connecting with people working in data, technology, engineering and AI.
-
-<p>
-  <a href="https://www.linkedin.com/in/pratik-bhattacharya-de/">
-    <img src="https://img.shields.io/badge/LinkedIn-Let's%20Connect-0A66C2?style=for-the-badge&logo=linkedin" />
-  </a>
-  <a href="mailto:pratikbhattacharya.de@outlook.com">
-    <img src="https://img.shields.io/badge/Email-Say%20Hello-EA4335?style=for-the-badge&logo=gmail&logoColor=white" />
-  </a>
-</p>
 
 <p align="center">
-  <i>Building my way forward, one problem at a time.</i>
+  <sub>Curiosity drives the questions. Engineering builds the answers.</sub>
 </p>
