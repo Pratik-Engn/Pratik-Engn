@@ -93,17 +93,17 @@ My long-term goal is to build reliable data systems, develop scalable pipelines,
 
 <p>Understanding how data travels through modern engineering systems.</p>
 
+<img src="assets/data-pipeline.gif" width="30%" alt="Animated data pipeline"/>
+
 <br/>
 
-<img src="assets/data-pipeline.gif" width="60%" alt="Animated data pipeline showing data travelling through ingestion, transformation, storage and analytics."/>
+<sub>
+DATA SOURCES → INGESTION → TRANSFORMATION → STORAGE → ANALYTICS
+</sub>
 
 <br/><br/>
 
-`DATA SOURCES` → `INGESTION` → `TRANSFORMATION` → `STORAGE` → `ANALYTICS`
-
-<br/>
-
-<sub>Python · SQL · ETL/ELT · Data Engineering · Data Infrastructure</sub>
+<sub>Python · SQL · ETL/ELT · Data Engineering</sub>
 
 </div>
 
